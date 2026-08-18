@@ -1,0 +1,23 @@
+# Private source data and generated reports
+/r6data/
+/reporte_*.html
+
+# Temporarily quarantined: currently contain embedded account identities
+/main.py
+/build_account_reports.py
+
+# Temporarily quarantined until provenance and redistribution are verified
+/report-assets/
+
+# Local environments and caches
+/.venv/
+__pycache__/
+*.py[cod]
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Local operating-system files
+.DS_Store
