@@ -10,13 +10,19 @@ The stable identity whose matches and performance are being analyzed.
 _Avoid_: User, profile, subject
 
 **Account identifier**:
-The stable, private identifier used to select a player account independently of
-changes to its handle.
+The stable, private identity of a player account, independent of changes to its
+handle.
 _Avoid_: Username, handle, display name
 
 **Handle**:
-The mutable name displayed for a player account at a particular time.
+The mutable Ubisoft username displayed for a player account and used to find
+it when its account identifier is not known.
 _Avoid_: Account identifier
+
+**Player selector**:
+A value used to find a player account, expressed as either a handle or an
+account identifier.
+_Avoid_: Username
 
 **Dataset**:
 The match history selected for a player account, season, and session type.
@@ -62,3 +68,18 @@ _Avoid_: Analysis
 A generated, self-contained report with enough provenance to identify the
 dataset snapshot and analysis rules that produced it.
 _Avoid_: HTML file
+
+**Report plan**:
+The constrained, evidence-linked selection and organization of insights,
+sections, visualizations, and narrative derived from season analysis.
+_Avoid_: HTML, prompt response
+
+**Report job**:
+An asynchronous attempt to turn a player selector into a report artifact, with
+an observable status and outcome.
+_Avoid_: Request, background task
+
+**Published report**:
+A public, shareable, and indexable report artifact that can be discovered by
+people other than its requester.
+_Avoid_: Private report, unlisted report
