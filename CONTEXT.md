@@ -60,6 +60,11 @@ An evidence-backed observation derived from season analysis, accompanied by
 its sample quality and applicable caveat.
 _Avoid_: Claim, recommendation copy
 
+**Descriptive pattern**:
+A free-form explanation that communicates one or more evidence-backed findings
+without claiming causation.
+_Avoid_: Raw metric, generic summary
+
 **Report**:
 The human-readable presentation of one season analysis.
 _Avoid_: Analysis
@@ -74,6 +79,11 @@ The constrained, evidence-linked selection and organization of insights,
 sections, visualizations, and narrative derived from season analysis.
 _Avoid_: HTML, prompt response
 
+**Report scope**:
+The match-history span covered by a report, such as one season or the player
+account's full available career.
+_Avoid_: Date filter
+
 **Report job**:
 An asynchronous attempt to turn a player selector into a report artifact, with
 an observable status and outcome.
@@ -83,3 +93,12 @@ _Avoid_: Request, background task
 A public, shareable, and indexable report artifact that can be discovered by
 people other than its requester.
 _Avoid_: Private report, unlisted report
+
+**Current report**:
+The latest validated published report for one player account and report scope.
+_Avoid_: Report history
+
+**Stale report**:
+A current report that remains usable but is eligible for regeneration because
+its freshness period has elapsed.
+_Avoid_: Expired report, deleted report
